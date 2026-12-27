@@ -1,0 +1,608 @@
+{
+ "corte": "2026-12-23",
+ "BRAx|EM|exploracao": {
+  "m1": 52.4,
+  "m4": 57.1,
+  "multinivel": {
+   "dif": 4.73,
+   "ic": [
+    2.45,
+    7.01
+   ],
+   "trajetorias": 599
+  },
+  "por_professor": {
+   "dif": 4.73,
+   "ic": [
+    0.891,
+    8.569
+   ],
+   "professores": 20,
+   "aplicacoes": 56,
+   "media_por_professor": -0.986,
+   "professores_com_alta": 55.0
+  }
+ },
+ "BRAx|EM|experimentacao": {
+  "m1": 57.9,
+  "m4": 63.3,
+  "multinivel": {
+   "dif": 5.398,
+   "ic": [
+    3.066,
+    7.729
+   ],
+   "trajetorias": 599
+  },
+  "por_professor": {
+   "dif": 5.398,
+   "ic": [
+    3.25,
+    7.546
+   ],
+   "professores": 20,
+   "aplicacoes": 56,
+   "media_por_professor": 3.821,
+   "professores_com_alta": 75.0
+  }
+ },
+ "BRAx|EM|reflexao": {
+  "m1": 57.4,
+  "m4": 60.8,
+  "multinivel": {
+   "dif": 3.395,
+   "ic": [
+    0.803,
+    5.986
+   ],
+   "trajetorias": 599
+  },
+  "por_professor": {
+   "dif": 3.395,
+   "ic": [
+    -0.647,
+    7.436
+   ],
+   "professores": 20,
+   "aplicacoes": 56,
+   "media_por_professor": 1.188,
+   "professores_com_alta": 55.0
+  }
+ },
+ "BRAx|EM|colaboracao": {
+  "m1": 61.5,
+  "m4": 67.9,
+  "multinivel": {
+   "dif": 6.455,
+   "ic": [
+    3.959,
+    8.952
+   ],
+   "trajetorias": 599
+  },
+  "por_professor": {
+   "dif": 6.455,
+   "ic": [
+    4.044,
+    8.867
+   ],
+   "professores": 20,
+   "aplicacoes": 56,
+   "media_por_professor": 4.799,
+   "professores_com_alta": 75.0
+  }
+ },
+ "BRAx|EM|media4": {
+  "m1": 57.3,
+  "m4": 62.3,
+  "multinivel": {
+   "dif": 4.994,
+   "ic": [
+    3.717,
+    6.272
+   ],
+   "trajetorias": 599
+  },
+  "por_professor": {
+   "dif": 4.994,
+   "ic": [
+    3.45,
+    6.539
+   ],
+   "professores": 20,
+   "aplicacoes": 56,
+   "media_por_professor": 2.205,
+   "professores_com_alta": 75.0
+  }
+ },
+ "BRAx|F2|exploracao": {
+  "m1": 69.7,
+  "m4": 71.8,
+  "multinivel": {
+   "dif": 2.013,
+   "ic": [
+    -0.195,
+    4.22
+   ],
+   "trajetorias": 530
+  },
+  "por_professor": {
+   "dif": 2.013,
+   "ic": [
+    0.392,
+    3.633
+   ],
+   "professores": 15,
+   "aplicacoes": 44,
+   "media_por_professor": 3.224,
+   "professores_com_alta": 73.3
+  }
+ },
+ "BRAx|F2|experimentacao": {
+  "m1": 71.4,
+  "m4": 75.2,
+  "multinivel": {
+   "dif": 3.774,
+   "ic": [
+    1.483,
+    6.064
+   ],
+   "trajetorias": 530
+  },
+  "por_professor": {
+   "dif": 3.774,
+   "ic": [
+    0.324,
+    7.223
+   ],
+   "professores": 15,
+   "aplicacoes": 44,
+   "media_por_professor": 3.805,
+   "professores_com_alta": 66.7
+  }
+ },
+ "BRAx|F2|reflexao": {
+  "m1": 71.4,
+  "m4": 74.8,
+  "multinivel": {
+   "dif": 3.396,
+   "ic": [
+    0.96,
+    5.832
+   ],
+   "trajetorias": 530
+  },
+  "por_professor": {
+   "dif": 3.396,
+   "ic": [
+    1.176,
+    5.616
+   ],
+   "professores": 15,
+   "aplicacoes": 44,
+   "media_por_professor": 3.425,
+   "professores_com_alta": 73.3
+  }
+ },
+ "BRAx|F2|colaboracao": {
+  "m1": 77.9,
+  "m4": 78.2,
+  "multinivel": {
+   "dif": 0.377,
+   "ic": [
+    -1.939,
+    2.694
+   ],
+   "trajetorias": 530
+  },
+  "por_professor": {
+   "dif": 0.377,
+   "ic": [
+    -1.971,
+    2.725
+   ],
+   "professores": 15,
+   "aplicacoes": 44,
+   "media_por_professor": 0.086,
+   "professores_com_alta": 46.7
+  }
+ },
+ "BRAx|F2|media4": {
+  "m1": 72.6,
+  "m4": 75.0,
+  "multinivel": {
+   "dif": 2.39,
+   "ic": [
+    1.179,
+    3.601
+   ],
+   "trajetorias": 530
+  },
+  "por_professor": {
+   "dif": 2.39,
+   "ic": [
+    0.698,
+    4.082
+   ],
+   "professores": 15,
+   "aplicacoes": 44,
+   "media_por_professor": 2.635,
+   "professores_com_alta": 60.0
+  }
+ },
+ "BRAx|F1|exploracao": {
+  "m1": 82.5,
+  "m4": 83.9,
+  "multinivel": {
+   "dif": 1.49,
+   "ic": [
+    -0.602,
+    3.582
+   ],
+   "trajetorias": 604
+  },
+  "por_professor": {
+   "dif": 1.49,
+   "ic": [
+    -0.968,
+    3.949
+   ],
+   "professores": 11,
+   "aplicacoes": 48,
+   "media_por_professor": 2.052,
+   "professores_com_alta": 63.6
+  }
+ },
+ "BRAx|F1|experimentacao": {
+  "m1": 75.0,
+  "m4": 77.8,
+  "multinivel": {
+   "dif": 2.815,
+   "ic": [
+    0.171,
+    5.458
+   ],
+   "trajetorias": 604
+  },
+  "por_professor": {
+   "dif": 2.815,
+   "ic": [
+    -0.11,
+    5.739
+   ],
+   "professores": 11,
+   "aplicacoes": 48,
+   "media_por_professor": 4.7,
+   "professores_com_alta": 63.6
+  }
+ },
+ "BRAx|F1|reflexao": {
+  "m1": 77.6,
+  "m4": 76.2,
+  "multinivel": {
+   "dif": -1.407,
+   "ic": [
+    -4.007,
+    1.193
+   ],
+   "trajetorias": 604
+  },
+  "por_professor": {
+   "dif": -1.407,
+   "ic": [
+    -3.811,
+    0.996
+   ],
+   "professores": 11,
+   "aplicacoes": 48,
+   "media_por_professor": 6.33,
+   "professores_com_alta": 36.4
+  }
+ },
+ "BRAx|F1|colaboracao": {
+  "m1": 82.0,
+  "m4": 83.8,
+  "multinivel": {
+   "dif": 1.738,
+   "ic": [
+    -0.592,
+    4.069
+   ],
+   "trajetorias": 604
+  },
+  "por_professor": {
+   "dif": 1.738,
+   "ic": [
+    -1.61,
+    5.087
+   ],
+   "professores": 11,
+   "aplicacoes": 48,
+   "media_por_professor": 1.813,
+   "professores_com_alta": 45.5
+  }
+ },
+ "BRAx|F1|media4": {
+  "m1": 79.3,
+  "m4": 80.4,
+  "multinivel": {
+   "dif": 1.159,
+   "ic": [
+    -0.124,
+    2.442
+   ],
+   "trajetorias": 604
+  },
+  "por_professor": {
+   "dif": 1.159,
+   "ic": [
+    0.377,
+    1.941
+   ],
+   "professores": 11,
+   "aplicacoes": 48,
+   "media_por_professor": 3.724,
+   "professores_com_alta": 81.8
+  }
+ },
+ "BRAx|entre_etapas|exploracao": {
+  "p": 0.3177
+ },
+ "BRAx|entre_etapas|experimentacao": {
+  "p": 0.3471
+ },
+ "BRAx|entre_etapas|reflexao": {
+  "p": 0.0025
+ },
+ "BRAx|entre_etapas|colaboracao": {
+  "p": 0.0004
+ },
+ "BRAx|entre_etapas|media4": {
+  "p": 0.0002
+ },
+ "Chip|EM|exploracao": {
+  "m1": 48.3,
+  "m4": 54.5,
+  "multinivel": {
+   "dif": 6.263,
+   "ic": [
+    3.467,
+    9.058
+   ],
+   "trajetorias": 330
+  },
+  "por_professor": {
+   "dif": 6.263,
+   "ic": [
+    2.745,
+    9.78
+   ],
+   "professores": 23,
+   "aplicacoes": 41,
+   "media_por_professor": 6.554,
+   "professores_com_alta": 78.3
+  }
+ },
+ "Chip|EM|experimentacao": {
+  "m1": 57.6,
+  "m4": 63.1,
+  "multinivel": {
+   "dif": 5.556,
+   "ic": [
+    2.569,
+    8.542
+   ],
+   "trajetorias": 330
+  },
+  "por_professor": {
+   "dif": 5.556,
+   "ic": [
+    1.702,
+    9.409
+   ],
+   "professores": 23,
+   "aplicacoes": 41,
+   "media_por_professor": 5.115,
+   "professores_com_alta": 60.9
+  }
+ },
+ "Chip|EM|reflexao": {
+  "m1": 53.2,
+  "m4": 57.4,
+  "multinivel": {
+   "dif": 4.141,
+   "ic": [
+    0.914,
+    7.369
+   ],
+   "trajetorias": 330
+  },
+  "por_professor": {
+   "dif": 4.141,
+   "ic": [
+    -0.363,
+    8.646
+   ],
+   "professores": 23,
+   "aplicacoes": 41,
+   "media_por_professor": 3.278,
+   "professores_com_alta": 56.5
+  }
+ },
+ "Chip|EM|colaboracao": {
+  "m1": 61.5,
+  "m4": 67.5,
+  "multinivel": {
+   "dif": 5.96,
+   "ic": [
+    2.739,
+    9.18
+   ],
+   "trajetorias": 330
+  },
+  "por_professor": {
+   "dif": 5.96,
+   "ic": [
+    2.575,
+    9.344
+   ],
+   "professores": 23,
+   "aplicacoes": 41,
+   "media_por_professor": 5.237,
+   "professores_com_alta": 69.6
+  }
+ },
+ "Chip|EM|media4": {
+  "m1": 55.2,
+  "m4": 60.6,
+  "multinivel": {
+   "dif": 5.48,
+   "ic": [
+    3.865,
+    7.095
+   ],
+   "trajetorias": 330
+  },
+  "por_professor": {
+   "dif": 5.48,
+   "ic": [
+    3.334,
+    7.626
+   ],
+   "professores": 23,
+   "aplicacoes": 41,
+   "media_por_professor": 5.046,
+   "professores_com_alta": 78.3
+  }
+ },
+ "Chip|F2|exploracao": {
+  "m1": 62.9,
+  "m4": 69.5,
+  "multinivel": {
+   "dif": 6.615,
+   "ic": [
+    3.888,
+    9.343
+   ],
+   "trajetorias": 388
+  },
+  "por_professor": {
+   "dif": 6.615,
+   "ic": [
+    2.816,
+    10.414
+   ],
+   "professores": 15,
+   "aplicacoes": 36,
+   "media_por_professor": 9.889,
+   "professores_com_alta": 93.3
+  }
+ },
+ "Chip|F2|experimentacao": {
+  "m1": 68.0,
+  "m4": 73.2,
+  "multinivel": {
+   "dif": 5.241,
+   "ic": [
+    2.475,
+    8.006
+   ],
+   "trajetorias": 388
+  },
+  "por_professor": {
+   "dif": 5.241,
+   "ic": [
+    2.461,
+    8.02
+   ],
+   "professores": 15,
+   "aplicacoes": 36,
+   "media_por_professor": 8.191,
+   "professores_com_alta": 86.7
+  }
+ },
+ "Chip|F2|reflexao": {
+  "m1": 71.6,
+  "m4": 71.0,
+  "multinivel": {
+   "dif": -0.515,
+   "ic": [
+    -3.241,
+    2.21
+   ],
+   "trajetorias": 388
+  },
+  "por_professor": {
+   "dif": -0.515,
+   "ic": [
+    -3.653,
+    2.622
+   ],
+   "professores": 15,
+   "aplicacoes": 36,
+   "media_por_professor": 2.206,
+   "professores_com_alta": 60.0
+  }
+ },
+ "Chip|F2|colaboracao": {
+  "m1": 70.8,
+  "m4": 75.9,
+  "multinivel": {
+   "dif": 5.155,
+   "ic": [
+    2.35,
+    7.959
+   ],
+   "trajetorias": 388
+  },
+  "por_professor": {
+   "dif": 5.155,
+   "ic": [
+    1.862,
+    8.447
+   ],
+   "professores": 15,
+   "aplicacoes": 36,
+   "media_por_professor": 4.783,
+   "professores_com_alta": 60.0
+  }
+ },
+ "Chip|F2|media4": {
+  "m1": 68.3,
+  "m4": 72.4,
+  "multinivel": {
+   "dif": 4.124,
+   "ic": [
+    2.572,
+    5.675
+   ],
+   "trajetorias": 388
+  },
+  "por_professor": {
+   "dif": 4.124,
+   "ic": [
+    2.354,
+    5.893
+   ],
+   "professores": 15,
+   "aplicacoes": 36,
+   "media_por_professor": 6.267,
+   "professores_com_alta": 100.0
+  }
+ },
+ "Chip|entre_etapas|exploracao": {
+  "p": 0.8792
+ },
+ "Chip|entre_etapas|experimentacao": {
+  "p": 0.8431
+ },
+ "Chip|entre_etapas|reflexao": {
+  "p": 0.063
+ },
+ "Chip|entre_etapas|colaboracao": {
+  "p": 0.5242
+ },
+ "Chip|entre_etapas|media4": {
+  "p": 0.2256
+ }
+}

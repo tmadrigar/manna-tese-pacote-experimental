@@ -4232,68 +4232,78 @@
  },
  "kdts": {
   "BRAx": {
-   "avaliacoes": 4675,
+   "avaliacoes": 5578,
    "itens": {
     "integracaoProfessor": [
-     4.337,
-     4.314,
-     4.361
+     4.328,
+     4.306,
+     4.349
     ],
     "curiosidade": [
-     4.161,
-     4.136,
-     4.186
+     4.158,
+     4.135,
+     4.181
     ],
     "aprendizagemPratica": [
      4.139,
-     4.114,
-     4.165
-    ],
-    "aplicacaoConhecimento": [
-     4.136,
-     4.111,
+     4.115,
      4.162
     ],
+    "aplicacaoConhecimento": [
+     4.137,
+     4.114,
+     4.16
+    ],
     "diversao": [
-     4.12,
-     4.095,
-     4.145
+     4.113,
+     4.09,
+     4.136
     ],
     "impactoDesempenho": [
-     4.124,
-     4.098,
-     4.149
+     4.121,
+     4.097,
+     4.144
     ],
     "motivacao": [
-     4.107,
-     4.082,
-     4.133
+     4.097,
+     4.074,
+     4.12
     ],
     "facilitacaoConceitos": [
-     4.103,
+     4.102,
      4.078,
-     4.128
+     4.125
     ]
    },
+   "medias_2casas": {
+    "integracaoProfessor": 4.33,
+    "curiosidade": 4.16,
+    "aprendizagemPratica": 4.14,
+    "aplicacaoConhecimento": 4.14,
+    "diversao": 4.11,
+    "impactoDesempenho": 4.12,
+    "motivacao": 4.1,
+    "facilitacaoConceitos": 4.1
+   },
    "nota_4_ou_5_pct": {
-    "integracaoProfessor": 87.8,
-    "curiosidade": 82.0,
-    "aprendizagemPratica": 80.7,
-    "aplicacaoConhecimento": 81.0,
-    "diversao": 79.8,
+    "integracaoProfessor": 87.3,
+    "curiosidade": 81.9,
+    "aprendizagemPratica": 80.5,
+    "aplicacaoConhecimento": 80.8,
+    "diversao": 79.4,
     "impactoDesempenho": 79.7,
-    "motivacao": 80.4,
-    "facilitacaoConceitos": 79.0
+    "motivacao": 80.0,
+    "facilitacaoConceitos": 78.6
    },
    "essencial": [
-    65.6,
-    64.3,
-    67.0
+    64.8,
+    63.5,
+    66.0
    ],
    "recomendaria": [
-    95.7,
-    95.1,
-    96.3
+    95.9,
+    95.3,
+    96.4
    ]
   },
   "Chip": {
@@ -4340,6 +4350,16 @@
      4.04
     ]
    },
+   "medias_2casas": {
+    "integracaoProfessor": 4.31,
+    "curiosidade": 4.08,
+    "aprendizagemPratica": 4.07,
+    "aplicacaoConhecimento": 4.0,
+    "diversao": 4.01,
+    "impactoDesempenho": 4.03,
+    "motivacao": 3.99,
+    "facilitacaoConceitos": 4.0
+   },
    "nota_4_ou_5_pct": {
     "integracaoProfessor": 86.5,
     "curiosidade": 79.4,
@@ -4362,63 +4382,73 @@
    ]
   },
   "BRAx|PAF": {
-   "avaliacoes": 2499,
+   "avaliacoes": 2534,
    "itens": {
     "integracaoProfessor": [
-     4.341,
-     4.308,
-     4.373
+     4.339,
+     4.307,
+     4.371
     ],
     "curiosidade": [
-     4.187,
-     4.153,
-     4.22
+     4.182,
+     4.149,
+     4.216
     ],
     "aprendizagemPratica": [
-     4.132,
-     4.096,
-     4.167
+     4.125,
+     4.09,
+     4.161
     ],
     "aplicacaoConhecimento": [
-     4.126,
-     4.092,
-     4.16
+     4.12,
+     4.086,
+     4.154
     ],
     "diversao": [
-     4.112,
-     4.077,
-     4.146
+     4.107,
+     4.073,
+     4.142
     ],
     "impactoDesempenho": [
-     4.117,
-     4.082,
-     4.153
+     4.114,
+     4.079,
+     4.149
     ],
     "motivacao": [
-     4.1,
-     4.066,
-     4.135
+     4.096,
+     4.061,
+     4.13
     ],
     "facilitacaoConceitos": [
-     4.088,
-     4.053,
-     4.122
+     4.083,
+     4.049,
+     4.118
     ]
    },
+   "medias_2casas": {
+    "integracaoProfessor": 4.34,
+    "curiosidade": 4.18,
+    "aprendizagemPratica": 4.13,
+    "aplicacaoConhecimento": 4.12,
+    "diversao": 4.11,
+    "impactoDesempenho": 4.11,
+    "motivacao": 4.1,
+    "facilitacaoConceitos": 4.08
+   },
    "nota_4_ou_5_pct": {
-    "integracaoProfessor": 88.0,
-    "curiosidade": 83.5,
-    "aprendizagemPratica": 81.0,
-    "aplicacaoConhecimento": 81.2,
-    "diversao": 80.1,
-    "impactoDesempenho": 79.9,
+    "integracaoProfessor": 87.9,
+    "curiosidade": 83.4,
+    "aprendizagemPratica": 80.9,
+    "aplicacaoConhecimento": 80.9,
+    "diversao": 79.9,
+    "impactoDesempenho": 79.8,
     "motivacao": 80.7,
-    "facilitacaoConceitos": 79.0
+    "facilitacaoConceitos": 78.7
    },
    "essencial": [
-    72.6,
+    72.5,
     70.8,
-    74.3
+    74.2
    ],
    "recomendaria": [
     95.2,
@@ -4427,68 +4457,78 @@
    ]
   },
   "BRAx|PAA": {
-   "avaliacoes": 2176,
+   "avaliacoes": 3044,
    "itens": {
     "integracaoProfessor": [
-     4.334,
-     4.3,
-     4.367
+     4.318,
+     4.29,
+     4.346
     ],
     "curiosidade": [
-     4.132,
-     4.095,
+     4.138,
+     4.107,
      4.169
     ],
     "aprendizagemPratica": [
-     4.148,
-     4.112,
-     4.185
+     4.149,
+     4.119,
+     4.18
     ],
     "aplicacaoConhecimento": [
-     4.148,
-     4.111,
-     4.186
+     4.151,
+     4.121,
+     4.182
     ],
     "diversao": [
-     4.13,
-     4.093,
-     4.167
+     4.118,
+     4.087,
+     4.149
     ],
     "impactoDesempenho": [
-     4.131,
-     4.093,
-     4.169
+     4.126,
+     4.095,
+     4.158
     ],
     "motivacao": [
-     4.115,
-     4.077,
-     4.152
+     4.099,
+     4.067,
+     4.13
     ],
     "facilitacaoConceitos": [
-     4.121,
-     4.083,
-     4.158
+     4.117,
+     4.085,
+     4.149
     ]
    },
+   "medias_2casas": {
+    "integracaoProfessor": 4.32,
+    "curiosidade": 4.14,
+    "aprendizagemPratica": 4.15,
+    "aplicacaoConhecimento": 4.15,
+    "diversao": 4.12,
+    "impactoDesempenho": 4.13,
+    "motivacao": 4.1,
+    "facilitacaoConceitos": 4.12
+   },
    "nota_4_ou_5_pct": {
-    "integracaoProfessor": 87.6,
-    "curiosidade": 80.2,
-    "aprendizagemPratica": 80.3,
-    "aplicacaoConhecimento": 80.8,
-    "diversao": 79.4,
-    "impactoDesempenho": 79.4,
-    "motivacao": 80.1,
-    "facilitacaoConceitos": 79.1
+    "integracaoProfessor": 86.8,
+    "curiosidade": 80.7,
+    "aprendizagemPratica": 80.2,
+    "aplicacaoConhecimento": 80.7,
+    "diversao": 78.9,
+    "impactoDesempenho": 79.5,
+    "motivacao": 79.5,
+    "facilitacaoConceitos": 78.6
    },
    "essencial": [
-    57.7,
-    55.6,
-    59.7
+    58.3,
+    56.6,
+    60.1
    ],
    "recomendaria": [
-    96.3,
-    95.4,
-    97.0
+    96.5,
+    95.7,
+    97.1
    ]
   },
   "Chip|PAF": {
@@ -4534,6 +4574,16 @@
      3.845,
      3.981
     ]
+   },
+   "medias_2casas": {
+    "integracaoProfessor": 4.25,
+    "curiosidade": 4.01,
+    "aprendizagemPratica": 4.02,
+    "aplicacaoConhecimento": 3.93,
+    "diversao": 3.97,
+    "impactoDesempenho": 3.95,
+    "motivacao": 3.9,
+    "facilitacaoConceitos": 3.91
    },
    "nota_4_ou_5_pct": {
     "integracaoProfessor": 85.1,
@@ -4600,6 +4650,16 @@
      4.113
     ]
    },
+   "medias_2casas": {
+    "integracaoProfessor": 4.35,
+    "curiosidade": 4.13,
+    "aprendizagemPratica": 4.11,
+    "aplicacaoConhecimento": 4.05,
+    "diversao": 4.04,
+    "impactoDesempenho": 4.08,
+    "motivacao": 4.05,
+    "facilitacaoConceitos": 4.05
+   },
    "nota_4_ou_5_pct": {
     "integracaoProfessor": 87.5,
     "curiosidade": 81.4,
@@ -4629,11 +4689,26 @@
    "missoes_pct": 82.8,
    "kit_pct": 80.3,
    "selo": [
-    80.1,
-    79.0,
-    81.1
+    79.5,
+    78.5,
+    80.5
    ],
-   "pares_pct": 61.2
+   "pares_pct": 61.2,
+   "pares_de_quem_fez_a_missao_4": [
+    71.9,
+    70.6,
+    73.2
+   ],
+   "quatro_utilizaveis_pct": 69.0,
+   "missao_4_liberada": {
+    "matriculas": 5394,
+    "selo": [
+     85.8,
+     84.8,
+     86.7
+    ],
+    "quatro_utilizaveis_pct": 74.5
+   }
   },
   "Chip": {
    "matriculas": 2102,
@@ -4641,11 +4716,26 @@
    "missoes_pct": 70.3,
    "kit_pct": 67.5,
    "selo": [
-    66.5,
-    64.4,
-    68.4
+    66.6,
+    64.5,
+    68.5
    ],
-   "pares_pct": 50.5
+   "pares_pct": 50.5,
+   "pares_de_quem_fez_a_missao_4": [
+    64.7,
+    62.1,
+    67.3
+   ],
+   "quatro_utilizaveis_pct": 60.0,
+   "missao_4_liberada": {
+    "matriculas": 1818,
+    "selo": [
+     77.0,
+     75.0,
+     78.8
+    ],
+    "quatro_utilizaveis_pct": 69.4
+   }
   },
   "BRAx|PAF": {
    "matriculas": 3167,
@@ -4654,10 +4744,25 @@
    "kit_pct": 78.9,
    "selo": [
     78.5,
-    77.1,
+    77.0,
     79.9
    ],
-   "pares_pct": 69.5
+   "pares_pct": 69.5,
+   "pares_de_quem_fez_a_missao_4": [
+    83.0,
+    81.5,
+    84.5
+   ],
+   "quatro_utilizaveis_pct": 72.1,
+   "missao_4_liberada": {
+    "matriculas": 2910,
+    "selo": [
+     85.4,
+     84.1,
+     86.6
+    ],
+    "quatro_utilizaveis_pct": 78.5
+   }
   },
   "BRAx|PAA": {
    "matriculas": 2652,
@@ -4665,11 +4770,26 @@
    "missoes_pct": 83.1,
    "kit_pct": 82.1,
    "selo": [
-    81.9,
-    80.4,
-    83.3
+    80.8,
+    79.2,
+    82.2
    ],
-   "pares_pct": 51.2
+   "pares_pct": 51.2,
+   "pares_de_quem_fez_a_missao_4": [
+    59.0,
+    56.9,
+    61.1
+   ],
+   "quatro_utilizaveis_pct": 65.3,
+   "missao_4_liberada": {
+    "matriculas": 2484,
+    "selo": [
+     86.2,
+     84.8,
+     87.5
+    ],
+    "quatro_utilizaveis_pct": 69.8
+   }
   },
   "Chip|PAF": {
    "matriculas": 820,
@@ -4681,7 +4801,22 @@
     68.9,
     75.0
    ],
-   "pares_pct": 52.2
+   "pares_pct": 52.2,
+   "pares_de_quem_fez_a_missao_4": [
+    67.1,
+    63.2,
+    70.8
+   ],
+   "quatro_utilizaveis_pct": 65.9,
+   "missao_4_liberada": {
+    "matriculas": 738,
+    "selo": [
+     80.1,
+     77.0,
+     82.8
+    ],
+    "quatro_utilizaveis_pct": 73.2
+   }
   },
   "Chip|PAA": {
    "matriculas": 1282,
@@ -4689,11 +4824,35 @@
    "missoes_pct": 66.2,
    "kit_pct": 64.1,
    "selo": [
-    62.9,
-    60.2,
-    65.5
+    63.0,
+    60.3,
+    65.6
    ],
-   "pares_pct": 49.2
+   "pares_pct": 49.2,
+   "pares_de_quem_fez_a_missao_4": [
+    62.9,
+    59.4,
+    66.3
+   ],
+   "quatro_utilizaveis_pct": 56.2,
+   "missao_4_liberada": {
+    "matriculas": 1080,
+    "selo": [
+     74.8,
+     72.1,
+     77.3
+    ],
+    "quatro_utilizaveis_pct": 66.8
+   }
+  },
+  "alunos_com_ao_menos_um_selo": {
+   "n": 2058,
+   "alunos": 2772,
+   "pct": [
+    74.2,
+    72.6,
+    75.8
+   ]
   }
  },
  "consistencia": {
@@ -4757,41 +4916,65 @@
    5.978
   ],
   "so_paf": {
-   "alunos": 853,
+   "alunos": 838,
    "primeira": {
     "m1": [
-     53.39,
-     51.813,
-     54.967
+     53.321,
+     51.736,
+     54.906
     ],
     "m4": [
-     61.088,
-     59.48,
-     62.697
+     61.128,
+     59.52,
+     62.735
     ]
    },
    "segunda": {
     "m1": [
-     60.688,
-     59.171,
-     62.205
+     60.581,
+     59.047,
+     62.114
     ],
     "m4": [
-     64.215,
-     62.803,
-     65.626
+     64.151,
+     62.731,
+     65.57
     ]
    },
    "m1_segunda_menos_m1_primeira": [
-    7.298,
-    5.614,
-    8.982
+    7.259,
+    5.558,
+    8.961
    ],
    "m1_segunda_menos_m4_primeira": [
-    -0.401,
-    -2.016,
-    1.215
-   ]
+    -0.547,
+    -2.172,
+    1.078
+   ],
+   "m1_segunda_menos_m4_primeira_por_professor": [
+    -0.55,
+    -5.5,
+    4.4
+   ],
+   "intercalados": 234,
+   "sem_intercalar": {
+    "alunos": 604,
+    "primeira_m4": [
+     61.341,
+     59.373,
+     63.309
+    ],
+    "segunda_m1": [
+     62.348,
+     60.559,
+     64.137
+    ],
+    "m1_segunda_menos_m4_primeira_por_professor": [
+     1.01,
+     -6.0,
+     8.02
+    ]
+   }
   },
   "m1_segunda_menos_m4_primeira": [
    0.703,

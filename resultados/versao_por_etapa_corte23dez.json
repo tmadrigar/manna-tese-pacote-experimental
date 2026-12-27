@@ -1,0 +1,31 @@
+{
+ "coincide": {
+  "aplicacoes": 275,
+  "boletins": 12780,
+  "versoes": {
+   "EM": 112,
+   "F2": 103,
+   "F1": 60
+  }
+ },
+ "outra etapa": {
+  "aplicacoes": 14,
+  "boletins": 455,
+  "versoes": {
+   "EM": 14
+  }
+ },
+ "sem etapa da educação básica": {
+  "aplicacoes": 9,
+  "boletins": 264,
+  "versoes": {
+   "EM": 9
+  }
+ },
+ "total": {
+  "aplicacoes": 298,
+  "boletins": 13499
+ },
+ "coincide_pct": 92.3,
+ "coincide_pct_boletins": 94.7
+}

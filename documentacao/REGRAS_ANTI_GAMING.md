@@ -2,7 +2,7 @@
 
 Os boletins são preenchidos nas escolas, sem pesquisador presente. Antes das análises, três regras fixas examinam o relato da descoberta, o texto em que o aluno conta o que descobriu na missão. Um boletim marcado continua guardado e fica fora das médias, das trajetórias e dos índices. Nenhuma classificação por modelo de linguagem participa dessa seleção.
 
-As regras são aplicadas dentro de cada aplicação, nesta ordem; um boletim já marcado por uma regra não é examinado pelas seguintes.
+As regras são aplicadas dentro de cada aplicação, e cada uma examina todos os boletins com relato. Quando um boletim atende a mais de uma, fica registrado o primeiro motivo desta lista.
 
 | Ordem | Regra | Código em `dados/bol.tsv` | Definição |
 |---|---|---|---|

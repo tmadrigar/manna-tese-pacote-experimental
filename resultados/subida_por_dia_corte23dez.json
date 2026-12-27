@@ -1,0 +1,218 @@
+{
+ "trajetorias": 5277,
+ "subida_por_dia": {
+  "Manna Champion CHIP|PAA|exploracao": {
+   "dias_diferentes": [
+    8.2,
+    3.83,
+    12.57
+   ],
+   "mesmo_dia": [
+    4.66,
+    1.2,
+    8.12
+   ]
+  },
+  "Manna Champion CHIP|PAA|experimentacao": {
+   "dias_diferentes": [
+    7.22,
+    2.97,
+    11.47
+   ],
+   "mesmo_dia": [
+    3.36,
+    1.03,
+    5.69
+   ]
+  },
+  "Manna Champion CHIP|PAA|reflexao": {
+   "dias_diferentes": [
+    3.48,
+    -0.73,
+    7.69
+   ],
+   "mesmo_dia": [
+    -0.1,
+    -4.47,
+    4.27
+   ]
+  },
+  "Manna Champion CHIP|PAA|colaboracao": {
+   "dias_diferentes": [
+    7.75,
+    3.97,
+    11.54
+   ],
+   "mesmo_dia": [
+    3.36,
+    0.18,
+    6.54
+   ]
+  },
+  "Manna Champion CHIP|PAF|exploracao": {
+   "dias_diferentes": [
+    12.66,
+    8.08,
+    17.23
+   ],
+   "mesmo_dia": [
+    9.25,
+    3.17,
+    15.32
+   ]
+  },
+  "Manna Champion CHIP|PAF|experimentacao": {
+   "dias_diferentes": [
+    10.53,
+    6.21,
+    14.85
+   ],
+   "mesmo_dia": [
+    9.37,
+    5.25,
+    13.48
+   ]
+  },
+  "Manna Champion CHIP|PAF|reflexao": {
+   "dias_diferentes": [
+    9.77,
+    5.72,
+    13.83
+   ],
+   "mesmo_dia": [
+    3.65,
+    -0.51,
+    7.81
+   ]
+  },
+  "Manna Champion CHIP|PAF|colaboracao": {
+   "dias_diferentes": [
+    5.26,
+    0.62,
+    9.91
+   ],
+   "mesmo_dia": [
+    3.28,
+    0.15,
+    6.42
+   ]
+  },
+  "MannaBRAx 2|PAA|exploracao": {
+   "dias_diferentes": [
+    3.55,
+    0.92,
+    6.17
+   ],
+   "mesmo_dia": [
+    2.2,
+    0.16,
+    4.24
+   ]
+  },
+  "MannaBRAx 2|PAA|experimentacao": {
+   "dias_diferentes": [
+    5.25,
+    2.98,
+    7.52
+   ],
+   "mesmo_dia": [
+    3.08,
+    1.27,
+    4.89
+   ]
+  },
+  "MannaBRAx 2|PAA|reflexao": {
+   "dias_diferentes": [
+    3.14,
+    -0.16,
+    6.43
+   ],
+   "mesmo_dia": [
+    0.68,
+    -1.53,
+    2.9
+   ]
+  },
+  "MannaBRAx 2|PAA|colaboracao": {
+   "dias_diferentes": [
+    3.62,
+    1.19,
+    6.04
+   ],
+   "mesmo_dia": [
+    2.47,
+    0.33,
+    4.6
+   ]
+  },
+  "MannaBRAx 2|PAF|exploracao": {
+   "dias_diferentes": [
+    10.19,
+    7.55,
+    12.83
+   ],
+   "mesmo_dia": [
+    4.47,
+    2.75,
+    6.2
+   ]
+  },
+  "MannaBRAx 2|PAF|experimentacao": {
+   "dias_diferentes": [
+    7.99,
+    5.69,
+    10.3
+   ],
+   "mesmo_dia": [
+    4.44,
+    2.81,
+    6.08
+   ]
+  },
+  "MannaBRAx 2|PAF|reflexao": {
+   "dias_diferentes": [
+    7.84,
+    5.88,
+    9.81
+   ],
+   "mesmo_dia": [
+    3.35,
+    0.95,
+    5.75
+   ]
+  },
+  "MannaBRAx 2|PAF|colaboracao": {
+   "dias_diferentes": [
+    2.88,
+    0.61,
+    5.15
+   ],
+   "mesmo_dia": [
+    1.65,
+    -0.27,
+    3.56
+   ]
+  }
+ },
+ "subida_por_dia_resumo": {
+  "comparacoes": 16,
+  "maior_em_dias_diferentes": 16,
+  "claras_dias_diferentes": 14,
+  "claras_mesmo_dia": 12
+ },
+ "IoD_P4C": {
+  "total": 691,
+  "so_as_duas": 238,
+  "seguiram_para_IA": 423
+ },
+ "aplicacoes_inicio_mediano": {
+  "PAA": "2026-09",
+  "PAF": "2026-06"
+ },
+ "aplicacoes_sem_quarta_%": {
+  "PAA|Manna Champion CHIP": 28.2,
+  "PAA|MannaBRAx 2": 19.1,
+  "PAF|Manna Champion CHIP": 14.9,
+  "PAF|MannaBRAx 2": 23.2
+ }
+}

@@ -34,8 +34,8 @@ OUT = corte.RESIDENCIAS
 OUT.parent.mkdir(exist_ok=True)
 D4 = ["exploracao", "experimentacao", "reflexao", "colaboracao"]
 D5 = D4 + ["impacto"]
-# o Impacto entrou no boletim com o commit 3890f56 do Manna Evidência (29/06/2026, 10h18); os boletins anteriores
-# receberam a nota pela coleta retroativa em planilha (5.385 boletins), então só valem os criados a partir de 30/06
+# o Impacto entrou no boletim em 29/06/2026; os boletins anteriores receberam a nota por coleta retroativa.
+# No corte, 5.459 boletins são de antes de 30/06, então só valem os criados a partir desse dia
 IMPACTO_DESDE = "2026-06-30"
 ESCALA = {"PAF": (2, 5), "EM": (2, 5), "F2": (1, 4), "F1": (1, 3)}
 PROG = {"MannaBRAx 2": "BRAx", "Manna Champion CHIP": "Chip"}
@@ -237,19 +237,21 @@ R["professor_alunos"] = pa
 # ---------------------------------------------------------------- 6. KDTs
 IT = ["integracaoProfessor", "curiosidade", "aprendizagemPratica", "aplicacaoConhecimento", "diversao",
       "impactoDesempenho", "motivacao", "facilitacaoConceitos"]
-K = num(ler("kdt"), IT + ["ordem"])
+K = num(ler("kdt"), IT)
 info = bol.drop_duplicates("bootcampId").set_index("bootcampId")[["prog", "protocolo"]]
-K = K[K.bootcampId.isin(info.index) & (K.alunoId != "")].sort_values("ordem").drop_duplicates(["alunoId", "bootcampId"], keep="last")
+# uma linha por aluno, aplicação e kit: em 61 aplicações há avaliações de dois kits, e o aluno avalia cada um
+K = K[K.bootcampId.isin(info.index) & (K.alunoId != "")]
+assert not K.duplicated(["alunoId", "bootcampId", "kdt"]).any(), "mesmo kit avaliado duas vezes"
 K = K.join(info, on="bootcampId")
 kd = {}
 for nome, X in [(g, K[K.prog == g]) for g in ("BRAx", "Chip")] + [(f"{g}|{p}", K[(K.prog == g) & (K.protocolo == p)]) for g in ("BRAx", "Chip") for p in ("PAF", "PAA")]:
-    kd[nome] = {"avaliacoes": len(X), "itens": {i: ic(X[i]) for i in IT},
+    kd[nome] = {"avaliacoes": len(X), "itens": {i: ic(X[i]) for i in IT}, "medias_2casas": {i: round(float(X[i].mean()), 2) for i in IT},
                 "nota_4_ou_5_pct": {i: round(100 * float((X[i] >= 4).mean()), 1) for i in IT},
                 "essencial": wilson(int((X.essencialAprendizagem == "SIM").sum()), len(X)),
                 "recomendaria": wilson(int((X.recomendaria == "SIM").sum()), len(X))}
 R["kdts"] = kd
 
-# ---------------------------------------------------------------- 7. selo (inventário + todas as missões + avaliação do KDT)
+# ---------------------------------------------------------------- 7. selo (gravado pelo sistema: inventário + todas as missões + todos os KDTs da aplicação)
 nmiss = num(ler("nmiss"), ["n_miss"]).set_index("bootcampId").n_miss
 mt = bol.groupby(["alunoId", "bootcampId"]).size().rename("n_bol").reset_index().join(info, on="bootcampId")
 mt["n_miss"] = mt.bootcampId.map(nmiss).fillna(0)
@@ -259,7 +261,14 @@ eq_set = set(zip(eq.alunoId, eq.bootcampId)); par = ler("pares"); par_set = set(
 mt["inv"] = [(a, b) in inv_set for a, b in zip(mt.alunoId, mt.bootcampId)]
 mt["mis"] = (mt.n_bol >= mt.n_miss) & (mt.n_miss > 0)
 mt["kit"] = [(a, b) in kit_set for a, b in zip(mt.alunoId, mt.bootcampId)]
-mt["selo"] = mt.inv & mt.mis & mt.kit
+sg = ler("selo"); selo_set = set(zip(sg.alunoId, sg.bootcampId))
+mt["selo"] = [(a, b) in selo_set for a, b in zip(mt.alunoId, mt.bootcampId)]
+# o aluno só responde à missão 4 quando o professor a libera: base do selo = aplicações com ela liberada
+# (ou já respondida: em duas, a missão foi fechada depois dos envios)
+ml = ler("m4lib")
+mt["liberada"] = mt.bootcampId.isin(set(ml[ml.liberada == "1"].bootcampId) | set(bol[bol.numero == 4].bootcampId))
+mt["fez4"] = (mt.alunoId + "|" + mt.bootcampId).isin(bol[bol.numero == 4].alunoId + "|" + bol[bol.numero == 4].bootcampId)
+util = F.traj.unique(); mt["util"] = (mt.alunoId + "|" + mt.bootcampId).isin(util)
 mt["equipe"] = [(a, b) in eq_set for a, b in zip(mt.alunoId, mt.bootcampId)]
 mt["pares"] = [(a, b) in par_set for a, b in zip(mt.alunoId, mt.bootcampId)]
 sl = {}
@@ -268,6 +277,13 @@ for nome, X in [(g, mt[mt.prog == g]) for g in ("BRAx", "Chip")] + [(f"{g}|{p}",
     sl[nome] = {"matriculas": len(X), "inventario_pct": round(100 * X.inv.mean(), 1), "missoes_pct": round(100 * X.mis.mean(), 1),
                 "kit_pct": round(100 * X.kit.mean(), 1), "selo": wilson(int(X.selo.sum()), len(X)),
                 "pares_pct": round(100 * Eq.pares.mean(), 1) if len(Eq) else None}
+    Q = X[X.liberada]; E4 = Eq[Eq.fez4]  # a avaliação entre pares só abre depois da missão 4
+    sl[nome]["pares_de_quem_fez_a_missao_4"] = wilson(int(E4.pares.sum()), len(E4))
+    sl[nome]["quatro_utilizaveis_pct"] = round(100 * X.util.mean(), 1)
+    sl[nome]["missao_4_liberada"] = {"matriculas": len(Q), "selo": wilson(int(Q.selo.sum()), len(Q)), "quatro_utilizaveis_pct": round(100 * Q.util.mean(), 1)}
+mt["cpf"] = mt.alunoId.map(bol.drop_duplicates("alunoId").set_index("alunoId").cpf)
+por_aluno = mt.groupby("cpf").selo.any()
+sl["alunos_com_ao_menos_um_selo"] = {"n": int(por_aluno.sum()), "alunos": len(por_aluno), "pct": wilson(int(por_aluno.sum()), len(por_aluno))}
 R["selo"] = sl
 
 # ---------------------------------------------------------------- 8. consistência (alfa) por protocolo
@@ -295,11 +311,30 @@ long = {"alunos_2_ou_mais_micros": int(multi.cpf.nunique()),
         "sequencias": multi.groupby("cpf").apply(lambda x: " > ".join(x.micro)).value_counts().head(8).to_dict(),
         "primeira": {"m1": ic(pri.m1), "m4": ic(pri.m4)}, "segunda": {"m1": ic(seg.m1), "m4": ic(seg.m4)},
         "m1_segunda_menos_m1_primeira": ic(seg.m1 - pri.m1), "m4_segunda_menos_m4_primeira": ic(seg.m4 - pri.m4)}
-ambos_paf = (pri.protocolo == "PAF") & (seg.protocolo == "PAF")
+# as duas primeiras aplicações completas no PAF do Manna BRAx, uma de cada microcredencial (IoD e P4C)
+dados = F.groupby("traj").agg(prog=("prog", "first"), prof=("professorId", "first"), fim=("ordem", "max"))
+ambos_paf = ((pri.protocolo == "PAF") & (seg.protocolo == "PAF") & (pri.micro != seg.micro)
+             & (pri.traj.map(dados.prog) == "BRAx") & (seg.traj.map(dados.prog) == "BRAx"))
+intercalado = seg.inicio < pri.traj.map(dados.fim)
+
+
+def ic_professor(q):
+    """Começo da segunda menos fim da primeira, com erros-padrão agrupados por professor (t com G - 1 graus de liberdade)."""
+    d = (seg.m1 - pri.m4)[q]
+    m = smf.ols("d ~ 1", pd.DataFrame({"d": d})).fit(cov_type="cluster", cov_kwds={"groups": pd.factorize(pri.traj.map(dados.prof)[q])[0]}, use_t=True)
+    lo, hi = m.conf_int().iloc[0]
+    return [round(float(m.params.iloc[0]), 2), round(float(lo), 2), round(float(hi), 2)]
+
+
 long["so_paf"] = {"alunos": int(ambos_paf.sum()), "primeira": {"m1": ic(pri.m1[ambos_paf]), "m4": ic(pri.m4[ambos_paf])},
                   "segunda": {"m1": ic(seg.m1[ambos_paf]), "m4": ic(seg.m4[ambos_paf])},
                   "m1_segunda_menos_m1_primeira": ic((seg.m1 - pri.m1)[ambos_paf]),
                   "m1_segunda_menos_m4_primeira": ic((seg.m1 - pri.m4)[ambos_paf])}
+long["so_paf"]["m1_segunda_menos_m4_primeira_por_professor"] = ic_professor(ambos_paf)
+long["so_paf"]["intercalados"] = int((ambos_paf & intercalado).sum())
+q = ambos_paf & ~intercalado
+long["so_paf"]["sem_intercalar"] = {"alunos": int(q.sum()), "primeira_m4": ic(pri.m4[q]), "segunda_m1": ic(seg.m1[q]),
+                                    "m1_segunda_menos_m4_primeira_por_professor": ic_professor(q)}
 long["m1_segunda_menos_m4_primeira"] = ic(seg.m1 - pri.m4)
 R["longitudinal"] = long
 
@@ -316,6 +351,6 @@ for g in ("BRAx", "Chip"):
     print(f"  impacto {g}:", {k: v for k, v in evo[g].items() if k.startswith('impacto')})
 print("PROF x ALUNOS", json.dumps(pa, ensure_ascii=False))
 print("KDT", {k: (v["avaliacoes"], v["essencial"][0], v["itens"]["integracaoProfessor"][0]) for k, v in kd.items()})
-print("SELO", {k: (v["matriculas"], v["selo"][0], v["pares_pct"]) for k, v in sl.items()})
+print("SELO", {k: (v["matriculas"], v["selo"][0], v["pares_pct"]) for k, v in sl.items() if "matriculas" in v})
 print("ALFA", cons)
 print("LONGITUDINAL", json.dumps(long, ensure_ascii=False, default=str))

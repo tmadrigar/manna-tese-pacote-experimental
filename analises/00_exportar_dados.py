@@ -129,6 +129,14 @@ for c, p in (("id", "K"), ("alunoId", "A"), ("bootcampId", "C")):
     kd[c] = troca(kd[c], p)
 kd["createdAt"] = dia(kd.createdAt)
 gravar(kd, "kdt")
+# só os selos da regra do sistema, de alunos com boletim na aplicação
+sl = ler("selo"); _b = ler("bol"); com_boletim = set(zip(_b.alunoId, _b.bootcampId))
+sl = sl.loc[[x in com_boletim for x in zip(sl.alunoId, sl.bootcampId)], ["alunoId", "bootcampId"]].copy()
+for c, p in (("alunoId", "A"), ("bootcampId", "C")):
+    sl[c] = troca(sl[c], p)
+gravar(sl, "selo")
+m4 = ler("m4lib"); m4 = m4[m4.bootcampId.isin(BCS)].copy(); m4["bootcampId"] = troca(m4.bootcampId, "C")
+gravar(m4, "m4lib")
 nm = ler("nmiss"); nm = nm[nm.bootcampId.isin(BCS)].copy(); nm["bootcampId"] = troca(nm.bootcampId, "C")
 gravar(nm, "nmiss")
 

@@ -58,7 +58,7 @@ Um boletim por aluno e missão. 27.725 linhas.
 | `createdAt` | data do envio |
 | `ordem` | posição cronológica do envio |
 
-O item de Impacto entrou no boletim no fim de junho de 2026. Os boletins anteriores receberam a nota por uma coleta retroativa, e por isso as análises do Impacto usam só trajetórias iniciadas a partir de 30/06/2026.
+O item de Impacto entrou no boletim no fim de junho de 2026. Os boletins anteriores receberam a nota por uma coleta retroativa, e por isso as análises do Impacto começam em 30/06/2026: a evolução (`01`) usa as trajetórias iniciadas a partir desse dia, e as respostas ao item (`08`), os boletins enviados a partir dele.
 
 ## `rub.tsv`: rubricas do professor
 
@@ -102,7 +102,7 @@ Uma linha por avaliação feita por um aluno sobre um colega da equipe.
 | `id` | código do inventário (`I`) |
 | `alunoId` | código do aluno (`A`) |
 | `bootcampId` | código da aplicação (`C`) |
-| `paaModalidade` | etapa do PAA-5D (`NULL` no PAF) |
+| `paaModalidade` | etapa registrada no inventário; `NULL` quando não há etapa. Pode diferir do protocolo da aplicação, porque o sistema reaproveita a resposta do aluno a um inventário anterior. O protocolo da aplicação está em `modalidade`, em `bol.tsv` |
 | `exploracao`, `experimentacao`, `reflexao`, `colaboracao`, `impacto` | média dos itens de cada dimensão no inventário |
 | `createdAt` | data |
 | `ordem` | posição cronológica do registro |
@@ -115,12 +115,30 @@ Uma linha por avaliação feita por um aluno sobre um colega da equipe.
 | `alunoId` | código do aluno (`A`) |
 | `bootcampId` | código da aplicação (`C`) |
 | `tipo` | quem avaliou (`ALUNO`) |
-| `kdt` | nome do kit |
+| `kdt` | nome do kit, como está no cadastro (`KDT - Manna CuriosaMemte` é o KDT Manna CuriosaMente) |
 | `motivacao`, `curiosidade`, `diversao`, `aprendizagemPratica`, `facilitacaoConceitos`, `aplicacaoConhecimento`, `impactoDesempenho`, `integracaoProfessor` | itens de 1 a 5 |
 | `essencialAprendizagem` | o kit foi essencial para aprender: `SIM`, `TALVEZ` ou `NAO` |
 | `recomendaria` | recomendaria o kit a outros: `SIM`, `TALVEZ` ou `NAO` |
 | `createdAt` | data |
-| `ordem` | posição cronológica; quando o aluno avaliou o mesmo kit mais de uma vez na aplicação, vale a última |
+| `ordem` | posição cronológica do registro |
+
+Uma linha por aluno, aplicação e kit. Em algumas aplicações há dois kits, e o aluno avalia cada um; nenhum aluno avaliou o mesmo kit duas vezes na mesma aplicação.
+
+## `selo.tsv`: selos concedidos
+
+Uma linha por selo concedido pela regra do sistema, por aluno e aplicação: inventário, boletins e avaliação dos KDTs completos. Em 4 selos, não há inventário nessa aplicação. Ficaram fora 4 selos registrados manualmente, de alunos sem boletim na aplicação, que não entram nas taxas.
+
+| Coluna | Descrição |
+|---|---|
+| `alunoId` | código do aluno (`A`) |
+| `bootcampId` | código da aplicação (`C`) |
+
+## `m4lib.tsv`: quarta missão liberada
+
+| Coluna | Descrição |
+|---|---|
+| `bootcampId` | código da aplicação (`C`) |
+| `liberada` | 1 se a quarta missão estava aberta para os alunos no corte. O script `01` conta também como liberada a aplicação fechada que já tem boletins da quarta missão |
 
 ## `membros.tsv`: residentes
 
