@@ -1,0 +1,404 @@
+{
+ "corte": "2026-12-23",
+ "linhas_repetidas_equipe_missao": 0,
+ "grupos": {
+  "BRAx|PAF": {
+   "media": {
+    "dif": 2.44,
+    "ic": [
+     -1.24,
+     6.12
+    ],
+    "p": 0.18917236225762676,
+    "equipes": 469,
+    "professores": 54,
+    "m1": 79.4,
+    "m4": 81.9,
+    "sobem_pct": 36.7,
+    "iguais_pct": 35.8,
+    "descem_pct": 27.5,
+    "wilcoxon_p": 0.0024610328505571366,
+    "peso_igual_por_professor": {
+     "dif": 2.18,
+     "ic": [
+      -0.19,
+      4.56
+     ]
+    },
+    "m1_no_teto_pct": 29.4
+   },
+   "exploracao": {
+    "dif": 4.32,
+    "ic": [
+     0.73,
+     7.9
+    ],
+    "p": 0.019196483380314662,
+    "equipes": 469,
+    "professores": 54,
+    "m1": 76.5,
+    "m4": 80.9,
+    "sobem_pct": 27.1,
+    "iguais_pct": 59.1,
+    "descem_pct": 13.9,
+    "wilcoxon_p": 8.52516304398264e-06
+   },
+   "experimentacao": {
+    "dif": 1.44,
+    "ic": [
+     -2.1,
+     4.98
+    ],
+    "p": 0.41882304390134095,
+    "equipes": 469,
+    "professores": 54,
+    "m1": 80.1,
+    "m4": 81.5,
+    "sobem_pct": 22.8,
+    "iguais_pct": 58.6,
+    "descem_pct": 18.6,
+    "wilcoxon_p": 0.14683631384611706
+   },
+   "reflexao": {
+    "dif": 1.65,
+    "ic": [
+     -1.91,
+     5.22
+    ],
+    "p": 0.35646717416935736,
+    "equipes": 469,
+    "professores": 54,
+    "m1": 79.1,
+    "m4": 80.7,
+    "sobem_pct": 24.1,
+    "iguais_pct": 55.9,
+    "descem_pct": 20.0,
+    "wilcoxon_p": 0.07984914410935325
+   },
+   "colaboracao": {
+    "dif": 2.35,
+    "ic": [
+     -2.48,
+     7.17
+    ],
+    "p": 0.3341884255604302,
+    "equipes": 469,
+    "professores": 54,
+    "m1": 82.1,
+    "m4": 84.4,
+    "sobem_pct": 24.7,
+    "iguais_pct": 56.5,
+    "descem_pct": 18.8,
+    "wilcoxon_p": 0.015541076335859822
+   }
+  },
+  "BRAx|PAA": {
+   "media": {
+    "dif": 2.28,
+    "ic": [
+     0.0,
+     4.55
+    ],
+    "p": 0.04980160588375143,
+    "equipes": 346,
+    "professores": 41,
+    "m1": 84.1,
+    "m4": 86.4,
+    "sobem_pct": 32.7,
+    "iguais_pct": 48.0,
+    "descem_pct": 19.4,
+    "wilcoxon_p": 0.00019947289187551706,
+    "peso_igual_por_professor": {
+     "dif": 2.6,
+     "ic": [
+      0.37,
+      4.83
+     ]
+    },
+    "m1_no_teto_pct": 30.3
+   },
+   "exploracao": {
+    "dif": 3.32,
+    "ic": [
+     0.33,
+     6.32
+    ],
+    "p": 0.030541889215435585,
+    "equipes": 346,
+    "professores": 41,
+    "m1": 83.5,
+    "m4": 86.8,
+    "sobem_pct": 22.8,
+    "iguais_pct": 65.9,
+    "descem_pct": 11.3,
+    "wilcoxon_p": 0.0005789243206436268
+   },
+   "experimentacao": {
+    "dif": 0.94,
+    "ic": [
+     -1.77,
+     3.65
+    ],
+    "p": 0.4879682275169849,
+    "equipes": 346,
+    "professores": 41,
+    "m1": 83.7,
+    "m4": 84.6,
+    "sobem_pct": 19.1,
+    "iguais_pct": 65.9,
+    "descem_pct": 15.0,
+    "wilcoxon_p": 0.27391621301730373
+   },
+   "reflexao": {
+    "dif": 3.47,
+    "ic": [
+     1.38,
+     5.56
+    ],
+    "p": 0.0017661783527661266,
+    "equipes": 346,
+    "professores": 41,
+    "m1": 83.5,
+    "m4": 86.9,
+    "sobem_pct": 23.4,
+    "iguais_pct": 66.5,
+    "descem_pct": 10.1,
+    "wilcoxon_p": 9.588489267652923e-05
+   },
+   "colaboracao": {
+    "dif": 1.37,
+    "ic": [
+     -1.53,
+     4.28
+    ],
+    "p": 0.34509332033005474,
+    "equipes": 346,
+    "professores": 41,
+    "m1": 85.7,
+    "m4": 87.1,
+    "sobem_pct": 17.6,
+    "iguais_pct": 69.9,
+    "descem_pct": 12.4,
+    "wilcoxon_p": 0.07090328523709559
+   }
+  },
+  "Chip|PAF": {
+   "media": {
+    "dif": 0.65,
+    "ic": [
+     -3.77,
+     5.07
+    ],
+    "p": 0.7652932111060291,
+    "equipes": 125,
+    "professores": 29,
+    "m1": 78.8,
+    "m4": 79.5,
+    "sobem_pct": 31.2,
+    "iguais_pct": 41.6,
+    "descem_pct": 27.2,
+    "wilcoxon_p": 0.5228591317141271,
+    "peso_igual_por_professor": {
+     "dif": 2.67,
+     "ic": [
+      -1.82,
+      7.17
+     ]
+    },
+    "m1_no_teto_pct": 29.6
+   },
+   "exploracao": {
+    "dif": 1.6,
+    "ic": [
+     -1.37,
+     4.57
+    ],
+    "p": 0.2788914370766088,
+    "equipes": 125,
+    "professores": 29,
+    "m1": 74.0,
+    "m4": 75.6,
+    "sobem_pct": 20.0,
+    "iguais_pct": 67.2,
+    "descem_pct": 12.8,
+    "wilcoxon_p": 0.26391866864857205
+   },
+   "experimentacao": {
+    "dif": -0.2,
+    "ic": [
+     -5.27,
+     4.87
+    ],
+    "p": 0.9361303375132984,
+    "equipes": 125,
+    "professores": 29,
+    "m1": 80.6,
+    "m4": 80.4,
+    "sobem_pct": 19.2,
+    "iguais_pct": 61.6,
+    "descem_pct": 19.2,
+    "wilcoxon_p": 0.8936946693232326
+   },
+   "reflexao": {
+    "dif": -0.0,
+    "ic": [
+     -6.54,
+     6.54
+    ],
+    "p": 1.0,
+    "equipes": 125,
+    "professores": 29,
+    "m1": 78.8,
+    "m4": 78.8,
+    "sobem_pct": 20.8,
+    "iguais_pct": 60.0,
+    "descem_pct": 19.2,
+    "wilcoxon_p": 0.9330604083288538
+   },
+   "colaboracao": {
+    "dif": 1.2,
+    "ic": [
+     -3.72,
+     6.12
+    ],
+    "p": 0.621025572253385,
+    "equipes": 125,
+    "professores": 29,
+    "m1": 82.0,
+    "m4": 83.2,
+    "sobem_pct": 16.8,
+    "iguais_pct": 69.6,
+    "descem_pct": 13.6,
+    "wilcoxon_p": 0.439439134066258
+   }
+  },
+  "Chip|PAA": {
+   "media": {
+    "dif": 4.49,
+    "ic": [
+     2.08,
+     6.91
+    ],
+    "p": 0.0006731074686690742,
+    "equipes": 178,
+    "professores": 30,
+    "m1": 81.0,
+    "m4": 85.5,
+    "sobem_pct": 39.3,
+    "iguais_pct": 46.6,
+    "descem_pct": 14.0,
+    "wilcoxon_p": 5.210364653876273e-07,
+    "peso_igual_por_professor": {
+     "dif": 3.4,
+     "ic": [
+      -0.15,
+      6.94
+     ]
+    },
+    "m1_no_teto_pct": 33.1
+   },
+   "exploracao": {
+    "dif": 3.51,
+    "ic": [
+     0.17,
+     6.85
+    ],
+    "p": 0.04004285376070841,
+    "equipes": 178,
+    "professores": 30,
+    "m1": 79.9,
+    "m4": 83.4,
+    "sobem_pct": 24.2,
+    "iguais_pct": 64.0,
+    "descem_pct": 11.8,
+    "wilcoxon_p": 0.006964658332778108
+   },
+   "experimentacao": {
+    "dif": 4.49,
+    "ic": [
+     1.4,
+     7.58
+    ],
+    "p": 0.005849990220064738,
+    "equipes": 178,
+    "professores": 30,
+    "m1": 81.3,
+    "m4": 85.8,
+    "sobem_pct": 26.4,
+    "iguais_pct": 62.9,
+    "descem_pct": 10.7,
+    "wilcoxon_p": 0.0005781110455382003
+   },
+   "reflexao": {
+    "dif": 5.34,
+    "ic": [
+     2.52,
+     8.16
+    ],
+    "p": 0.0005648164305501605,
+    "equipes": 178,
+    "professores": 30,
+    "m1": 81.0,
+    "m4": 86.4,
+    "sobem_pct": 25.8,
+    "iguais_pct": 65.7,
+    "descem_pct": 8.4,
+    "wilcoxon_p": 2.6561953193300998e-05
+   },
+   "colaboracao": {
+    "dif": 4.63,
+    "ic": [
+     1.47,
+     7.8
+    ],
+    "p": 0.005536283849297613,
+    "equipes": 178,
+    "professores": 30,
+    "m1": 81.6,
+    "m4": 86.2,
+    "sobem_pct": 27.0,
+    "iguais_pct": 64.6,
+    "descem_pct": 8.4,
+    "wilcoxon_p": 0.00029489317026226003
+   }
+  }
+ },
+ "tabela_pareada": {
+  "BRAx|PAF": {
+   "equipes": 469,
+   "prof_m1": 79.4,
+   "prof_m4": 81.9,
+   "alunos_m1": 64.7,
+   "alunos_m4": 69.3,
+   "dist_m1": 24.3,
+   "dist_m4": 21.7
+  },
+  "BRAx|PAA": {
+   "equipes": 346,
+   "prof_m1": 84.1,
+   "prof_m4": 86.4,
+   "alunos_m1": 68.1,
+   "alunos_m4": 71.0,
+   "dist_m1": 22.9,
+   "dist_m4": 22.6
+  },
+  "Chip|PAF": {
+   "equipes": 125,
+   "prof_m1": 78.8,
+   "prof_m4": 79.5,
+   "alunos_m1": 63.0,
+   "alunos_m4": 69.0,
+   "dist_m1": 26.6,
+   "dist_m4": 24.2
+  },
+  "Chip|PAA": {
+   "equipes": 178,
+   "prof_m1": 81.0,
+   "prof_m4": 85.5,
+   "alunos_m1": 62.9,
+   "alunos_m4": 67.9,
+   "dist_m1": 26.9,
+   "dist_m4": 26.6
+  }
+ }
+}

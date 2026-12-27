@@ -1,0 +1,467 @@
+{
+ "corte": "2026-12-23",
+ "BRAx|PAF|exploracao": {
+  "tese": {
+   "dif": 0.219,
+   "ic": [
+    0.183,
+    0.255
+   ],
+   "trajetorias": 2283
+  },
+  "por_professor": {
+   "dif": 0.219,
+   "ic": [
+    0.166,
+    0.272
+   ],
+   "professores": 56,
+   "aplicacoes": 150,
+   "media_por_professor": 0.225,
+   "professores_com_alta": 75.0
+  },
+  "todos_os_boletins": {
+   "dif": 0.232,
+   "ic": [
+    0.197,
+    0.266
+   ],
+   "trajetorias": 3069
+  }
+ },
+ "BRAx|PAF|experimentacao": {
+  "tese": {
+   "dif": 0.187,
+   "ic": [
+    0.15,
+    0.225
+   ],
+   "trajetorias": 2283
+  },
+  "por_professor": {
+   "dif": 0.187,
+   "ic": [
+    0.147,
+    0.228
+   ],
+   "professores": 56,
+   "aplicacoes": 150,
+   "media_por_professor": 0.128,
+   "professores_com_alta": 75.0
+  },
+  "todos_os_boletins": {
+   "dif": 0.184,
+   "ic": [
+    0.148,
+    0.221
+   ],
+   "trajetorias": 3069
+  }
+ },
+ "BRAx|PAF|reflexao": {
+  "tese": {
+   "dif": 0.167,
+   "ic": [
+    0.128,
+    0.207
+   ],
+   "trajetorias": 2283
+  },
+  "por_professor": {
+   "dif": 0.167,
+   "ic": [
+    0.12,
+    0.215
+   ],
+   "professores": 56,
+   "aplicacoes": 150,
+   "media_por_professor": 0.145,
+   "professores_com_alta": 73.2
+  },
+  "todos_os_boletins": {
+   "dif": 0.185,
+   "ic": [
+    0.147,
+    0.223
+   ],
+   "trajetorias": 3069
+  }
+ },
+ "BRAx|PAF|colaboracao": {
+  "tese": {
+   "dif": 0.068,
+   "ic": [
+    0.03,
+    0.107
+   ],
+   "trajetorias": 2283
+  },
+  "por_professor": {
+   "dif": 0.068,
+   "ic": [
+    0.023,
+    0.114
+   ],
+   "professores": 56,
+   "aplicacoes": 150,
+   "media_por_professor": -0.005,
+   "professores_com_alta": 55.4
+  },
+  "todos_os_boletins": {
+   "dif": 0.079,
+   "ic": [
+    0.042,
+    0.117
+   ],
+   "trajetorias": 3069
+  }
+ },
+ "BRAx|PAA|exploracao": {
+  "tese": {
+   "dif": 2.77,
+   "ic": [
+    1.501,
+    4.038
+   ],
+   "trajetorias": 1733
+  },
+  "por_professor": {
+   "dif": 2.77,
+   "ic": [
+    1.243,
+    4.297
+   ],
+   "professores": 43,
+   "aplicacoes": 148,
+   "media_por_professor": 1.204,
+   "professores_com_alta": 65.1
+  },
+  "todos_os_boletins": {
+   "dif": 3.024,
+   "ic": [
+    1.828,
+    4.22
+   ],
+   "trajetorias": 2470
+  }
+ },
+ "BRAx|PAA|experimentacao": {
+  "tese": {
+   "dif": 4.001,
+   "ic": [
+    2.591,
+    5.411
+   ],
+   "trajetorias": 1733
+  },
+  "por_professor": {
+   "dif": 4.001,
+   "ic": [
+    2.514,
+    5.488
+   ],
+   "professores": 43,
+   "aplicacoes": 148,
+   "media_por_professor": 3.394,
+   "professores_com_alta": 74.4
+  },
+  "todos_os_boletins": {
+   "dif": 3.946,
+   "ic": [
+    2.63,
+    5.261
+   ],
+   "trajetorias": 2470
+  }
+ },
+ "BRAx|PAA|reflexao": {
+  "tese": {
+   "dif": 1.721,
+   "ic": [
+    0.245,
+    3.198
+   ],
+   "trajetorias": 1733
+  },
+  "por_professor": {
+   "dif": 1.721,
+   "ic": [
+    0.103,
+    3.34
+   ],
+   "professores": 43,
+   "aplicacoes": 148,
+   "media_por_professor": 1.842,
+   "professores_com_alta": 53.5
+  },
+  "todos_os_boletins": {
+   "dif": 2.036,
+   "ic": [
+    0.657,
+    3.416
+   ],
+   "trajetorias": 2470
+  }
+ },
+ "BRAx|PAA|colaboracao": {
+  "tese": {
+   "dif": 2.952,
+   "ic": [
+    1.57,
+    4.335
+   ],
+   "trajetorias": 1733
+  },
+  "por_professor": {
+   "dif": 2.952,
+   "ic": [
+    1.509,
+    4.396
+   ],
+   "professores": 43,
+   "aplicacoes": 148,
+   "media_por_professor": 1.987,
+   "professores_com_alta": 58.1
+  },
+  "todos_os_boletins": {
+   "dif": 3.161,
+   "ic": [
+    1.863,
+    4.459
+   ],
+   "trajetorias": 2470
+  }
+ },
+ "Chip|PAF|exploracao": {
+  "tese": {
+   "dif": 0.328,
+   "ic": [
+    0.254,
+    0.402
+   ],
+   "trajetorias": 540
+  },
+  "por_professor": {
+   "dif": 0.328,
+   "ic": [
+    0.242,
+    0.414
+   ],
+   "professores": 36,
+   "aplicacoes": 57,
+   "media_por_professor": 0.222,
+   "professores_com_alta": 72.2
+  },
+  "todos_os_boletins": {
+   "dif": 0.319,
+   "ic": [
+    0.249,
+    0.39
+   ],
+   "trajetorias": 776
+  }
+ },
+ "Chip|PAF|experimentacao": {
+  "tese": {
+   "dif": 0.298,
+   "ic": [
+    0.22,
+    0.377
+   ],
+   "trajetorias": 540
+  },
+  "por_professor": {
+   "dif": 0.298,
+   "ic": [
+    0.198,
+    0.398
+   ],
+   "professores": 36,
+   "aplicacoes": 57,
+   "media_por_professor": 0.246,
+   "professores_com_alta": 80.6
+  },
+  "todos_os_boletins": {
+   "dif": 0.279,
+   "ic": [
+    0.206,
+    0.353
+   ],
+   "trajetorias": 776
+  }
+ },
+ "Chip|PAF|reflexao": {
+  "tese": {
+   "dif": 0.2,
+   "ic": [
+    0.117,
+    0.283
+   ],
+   "trajetorias": 540
+  },
+  "por_professor": {
+   "dif": 0.2,
+   "ic": [
+    0.107,
+    0.293
+   ],
+   "professores": 36,
+   "aplicacoes": 57,
+   "media_por_professor": 0.207,
+   "professores_com_alta": 66.7
+  },
+  "todos_os_boletins": {
+   "dif": 0.202,
+   "ic": [
+    0.124,
+    0.28
+   ],
+   "trajetorias": 776
+  }
+ },
+ "Chip|PAF|colaboracao": {
+  "tese": {
+   "dif": 0.128,
+   "ic": [
+    0.045,
+    0.21
+   ],
+   "trajetorias": 540
+  },
+  "por_professor": {
+   "dif": 0.128,
+   "ic": [
+    0.032,
+    0.224
+   ],
+   "professores": 36,
+   "aplicacoes": 57,
+   "media_por_professor": 0.144,
+   "professores_com_alta": 55.6
+  },
+  "todos_os_boletins": {
+   "dif": 0.095,
+   "ic": [
+    0.017,
+    0.173
+   ],
+   "trajetorias": 776
+  }
+ },
+ "Chip|PAA|exploracao": {
+  "tese": {
+   "dif": 6.496,
+   "ic": [
+    4.548,
+    8.444
+   ],
+   "trajetorias": 721
+  },
+  "por_professor": {
+   "dif": 6.496,
+   "ic": [
+    4.008,
+    8.983
+   ],
+   "professores": 34,
+   "aplicacoes": 78,
+   "media_por_professor": 8.15,
+   "professores_com_alta": 85.3
+  },
+  "todos_os_boletins": {
+   "dif": 6.199,
+   "ic": [
+    4.373,
+    8.025
+   ],
+   "trajetorias": 1226
+  }
+ },
+ "Chip|PAA|experimentacao": {
+  "tese": {
+   "dif": 5.363,
+   "ic": [
+    3.341,
+    7.385
+   ],
+   "trajetorias": 721
+  },
+  "por_professor": {
+   "dif": 5.363,
+   "ic": [
+    3.142,
+    7.584
+   ],
+   "professores": 34,
+   "aplicacoes": 78,
+   "media_por_professor": 6.457,
+   "professores_com_alta": 73.5
+  },
+  "todos_os_boletins": {
+   "dif": 5.53,
+   "ic": [
+    3.647,
+    7.413
+   ],
+   "trajetorias": 1226
+  }
+ },
+ "Chip|PAA|reflexao": {
+  "tese": {
+   "dif": 1.757,
+   "ic": [
+    -0.338,
+    3.851
+   ],
+   "trajetorias": 721
+  },
+  "por_professor": {
+   "dif": 1.757,
+   "ic": [
+    -1.01,
+    4.524
+   ],
+   "professores": 34,
+   "aplicacoes": 78,
+   "media_por_professor": 3.05,
+   "professores_com_alta": 58.8
+  },
+  "todos_os_boletins": {
+   "dif": 2.291,
+   "ic": [
+    0.308,
+    4.274
+   ],
+   "trajetorias": 1226
+  }
+ },
+ "Chip|PAA|colaboracao": {
+  "tese": {
+   "dif": 5.64,
+   "ic": [
+    3.524,
+    7.757
+   ],
+   "trajetorias": 721
+  },
+  "por_professor": {
+   "dif": 5.64,
+   "ic": [
+    3.075,
+    8.206
+   ],
+   "professores": 34,
+   "aplicacoes": 78,
+   "media_por_professor": 5.888,
+   "professores_com_alta": 70.6
+  },
+  "todos_os_boletins": {
+   "dif": 5.475,
+   "ic": [
+    3.483,
+    7.467
+   ],
+   "trajetorias": 1226
+  }
+ }
+}

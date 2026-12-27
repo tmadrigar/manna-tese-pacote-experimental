@@ -1,0 +1,71 @@
+{
+ "ED2": {
+  "trajetorias": 540,
+  "exploracao": [
+   3.24,
+   3.57
+  ],
+  "experimentacao": [
+   3.48,
+   3.78
+  ],
+  "reflexao": [
+   3.54,
+   3.74
+  ],
+  "colaboracao": [
+   3.75,
+   3.88
+  ],
+  "engajamento": [
+   3.71,
+   3.82
+  ]
+ },
+ "IoD": {
+  "trajetorias": 1265,
+  "exploracao": [
+   3.41,
+   3.66
+  ],
+  "experimentacao": [
+   3.58,
+   3.76
+  ],
+  "reflexao": [
+   3.62,
+   3.82
+  ],
+  "colaboracao": [
+   3.89,
+   3.96
+  ],
+  "engajamento": [
+   3.78,
+   3.87
+  ]
+ },
+ "P4C": {
+  "trajetorias": 1018,
+  "exploracao": [
+   3.59,
+   3.77
+  ],
+  "experimentacao": [
+   3.72,
+   3.92
+  ],
+  "reflexao": [
+   3.77,
+   3.9
+  ],
+  "colaboracao": [
+   3.97,
+   4.03
+  ],
+  "engajamento": [
+   3.89,
+   3.98
+  ]
+ }
+}

@@ -1,0 +1,359 @@
+{
+ "corte": "2026-12-23",
+ "evolucao_m1_m4_modelo": [
+  {
+   "programa": "BRAx",
+   "protocolo": "PAF",
+   "dimensao": "exploracao",
+   "sem": [
+    0.219,
+    0.183,
+    0.255
+   ],
+   "com": [
+    0.203,
+    0.169,
+    0.237
+   ],
+   "diferenca": -0.016,
+   "mesma_conclusao": true,
+   "traj_sem": 2283,
+   "traj_com": 2611
+  },
+  {
+   "programa": "BRAx",
+   "protocolo": "PAF",
+   "dimensao": "experimentacao",
+   "sem": [
+    0.187,
+    0.15,
+    0.225
+   ],
+   "com": [
+    0.182,
+    0.146,
+    0.217
+   ],
+   "diferenca": -0.005,
+   "mesma_conclusao": true,
+   "traj_sem": 2283,
+   "traj_com": 2611
+  },
+  {
+   "programa": "BRAx",
+   "protocolo": "PAF",
+   "dimensao": "reflexao",
+   "sem": [
+    0.167,
+    0.128,
+    0.207
+   ],
+   "com": [
+    0.168,
+    0.131,
+    0.205
+   ],
+   "diferenca": 0.001,
+   "mesma_conclusao": true,
+   "traj_sem": 2283,
+   "traj_com": 2611
+  },
+  {
+   "programa": "BRAx",
+   "protocolo": "PAF",
+   "dimensao": "colaboracao",
+   "sem": [
+    0.068,
+    0.03,
+    0.107
+   ],
+   "com": [
+    0.079,
+    0.042,
+    0.115
+   ],
+   "diferenca": 0.011,
+   "mesma_conclusao": true,
+   "traj_sem": 2283,
+   "traj_com": 2611
+  },
+  {
+   "programa": "BRAx",
+   "protocolo": "PAA",
+   "dimensao": "exploracao",
+   "sem": [
+    2.77,
+    1.501,
+    4.038
+   ],
+   "com": [
+    2.661,
+    1.538,
+    3.783
+   ],
+   "diferenca": -0.109,
+   "mesma_conclusao": true,
+   "traj_sem": 1733,
+   "traj_com": 2205
+  },
+  {
+   "programa": "BRAx",
+   "protocolo": "PAA",
+   "dimensao": "experimentacao",
+   "sem": [
+    4.001,
+    2.591,
+    5.411
+   ],
+   "com": [
+    2.661,
+    1.419,
+    3.902
+   ],
+   "diferenca": -1.34,
+   "mesma_conclusao": true,
+   "traj_sem": 1733,
+   "traj_com": 2205
+  },
+  {
+   "programa": "BRAx",
+   "protocolo": "PAA",
+   "dimensao": "reflexao",
+   "sem": [
+    1.721,
+    0.245,
+    3.198
+   ],
+   "com": [
+    1.406,
+    0.115,
+    2.697
+   ],
+   "diferenca": -0.315,
+   "mesma_conclusao": true,
+   "traj_sem": 1733,
+   "traj_com": 2205
+  },
+  {
+   "programa": "BRAx",
+   "protocolo": "PAA",
+   "dimensao": "colaboracao",
+   "sem": [
+    2.952,
+    1.57,
+    4.335
+   ],
+   "com": [
+    2.373,
+    1.156,
+    3.591
+   ],
+   "diferenca": -0.579,
+   "mesma_conclusao": true,
+   "traj_sem": 1733,
+   "traj_com": 2205
+  },
+  {
+   "programa": "Chip",
+   "protocolo": "PAF",
+   "dimensao": "exploracao",
+   "sem": [
+    0.328,
+    0.254,
+    0.402
+   ],
+   "com": [
+    0.308,
+    0.24,
+    0.376
+   ],
+   "diferenca": -0.02,
+   "mesma_conclusao": true,
+   "traj_sem": 540,
+   "traj_com": 629
+  },
+  {
+   "programa": "Chip",
+   "protocolo": "PAF",
+   "dimensao": "experimentacao",
+   "sem": [
+    0.298,
+    0.22,
+    0.377
+   ],
+   "com": [
+    0.251,
+    0.179,
+    0.323
+   ],
+   "diferenca": -0.047,
+   "mesma_conclusao": true,
+   "traj_sem": 540,
+   "traj_com": 629
+  },
+  {
+   "programa": "Chip",
+   "protocolo": "PAF",
+   "dimensao": "reflexao",
+   "sem": [
+    0.2,
+    0.117,
+    0.283
+   ],
+   "com": [
+    0.192,
+    0.116,
+    0.268
+   ],
+   "diferenca": -0.008,
+   "mesma_conclusao": true,
+   "traj_sem": 540,
+   "traj_com": 629
+  },
+  {
+   "programa": "Chip",
+   "protocolo": "PAF",
+   "dimensao": "colaboracao",
+   "sem": [
+    0.128,
+    0.045,
+    0.21
+   ],
+   "com": [
+    0.126,
+    0.051,
+    0.201
+   ],
+   "diferenca": -0.002,
+   "mesma_conclusao": true,
+   "traj_sem": 540,
+   "traj_com": 629
+  },
+  {
+   "programa": "Chip",
+   "protocolo": "PAA",
+   "dimensao": "exploracao",
+   "sem": [
+    6.496,
+    4.548,
+    8.444
+   ],
+   "com": [
+    6.184,
+    4.395,
+    7.972
+   ],
+   "diferenca": -0.312,
+   "mesma_conclusao": true,
+   "traj_sem": 721,
+   "traj_com": 849
+  },
+  {
+   "programa": "Chip",
+   "protocolo": "PAA",
+   "dimensao": "experimentacao",
+   "sem": [
+    5.363,
+    3.341,
+    7.385
+   ],
+   "com": [
+    5.3,
+    3.448,
+    7.153
+   ],
+   "diferenca": -0.063,
+   "mesma_conclusao": true,
+   "traj_sem": 721,
+   "traj_com": 849
+  },
+  {
+   "programa": "Chip",
+   "protocolo": "PAA",
+   "dimensao": "reflexao",
+   "sem": [
+    1.757,
+    -0.338,
+    3.851
+   ],
+   "com": [
+    2.316,
+    0.394,
+    4.238
+   ],
+   "diferenca": 0.559,
+   "mesma_conclusao": false,
+   "traj_sem": 721,
+   "traj_com": 849
+  },
+  {
+   "programa": "Chip",
+   "protocolo": "PAA",
+   "dimensao": "colaboracao",
+   "sem": [
+    5.64,
+    3.524,
+    7.757
+   ],
+   "com": [
+    5.183,
+    3.245,
+    7.12
+   ],
+   "diferenca": -0.457,
+   "mesma_conclusao": true,
+   "traj_sem": 721,
+   "traj_com": 849
+  }
+ ],
+ "distancia_professor_aluno": {
+  "BRAx|PAF": {
+   "sem": [
+    24.3,
+    21.7,
+    0.0
+   ],
+   "com": [
+    24.3,
+    21.6,
+    0.0
+   ]
+  },
+  "BRAx|PAA": {
+   "sem": [
+    22.9,
+    22.6,
+    0.7462
+   ],
+   "com": [
+    22.9,
+    22.8,
+    0.7997
+   ]
+  },
+  "Chip|PAF": {
+   "sem": [
+    26.6,
+    24.2,
+    0.0539
+   ],
+   "com": [
+    26.5,
+    24.0,
+    0.0236
+   ]
+  },
+  "Chip|PAA": {
+   "sem": [
+    26.9,
+    26.6,
+    0.4738
+   ],
+   "com": [
+    27.3,
+    27.3,
+    0.6646
+   ]
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "todos": {
+  "boletins": 22266,
+  "alunos_cpf": 2388,
+  "boletins_por_escala": {
+   "PAF": 8767,
+   "EM": 5503,
+   "F2": 4873,
+   "F1": 3123
+  },
+  "parte_de_cima_%": {
+   "exploracao": 60.6,
+   "experimentacao": 66.4,
+   "reflexao": 66.3,
+   "colaboracao": 72.2,
+   "impacto": 68.2
+  }
+ },
+ "sem_desconsiderados": {
+  "boletins": 19660,
+  "alunos_cpf": 2343,
+  "boletins_por_escala": {
+   "PAF": 7912,
+   "EM": 4575,
+   "F2": 4399,
+   "F1": 2774
+  },
+  "parte_de_cima_%": {
+   "exploracao": 59.8,
+   "experimentacao": 65.9,
+   "reflexao": 65.7,
+   "colaboracao": 71.9,
+   "impacto": 67.9
+  }
+ }
+}

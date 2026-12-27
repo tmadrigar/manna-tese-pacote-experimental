@@ -1,0 +1,593 @@
+{
+ "pareamento": {
+  "mannaid_participantes": 213,
+  "mannaid_por_programa": {
+   "BRAx": 95,
+   "Champion Chip": 91,
+   "sem programa": 14,
+   "Outro": 13
+  },
+  "evidencia_residentes": {
+   "BRAx": 104,
+   "Chip": 94
+  },
+  "pareados": 174,
+  "nos_dois_programas": 2,
+  "pareados_por_via": {
+   "email": 141,
+   "nome": 29,
+   "nome aproximado": 4
+  },
+  "programa_concorda": 169,
+  "residentes_sem_museu": {
+   "Chip": 11,
+   "BRAx": 11
+  },
+  "residentes_ativos_sem_museu": {
+   "BRAx": 9,
+   "Chip": 8
+  }
+ },
+ "funil": {
+  "Total": {
+   "no_museu_e_no_programa": 174,
+   "ativos": 156,
+   "oficina": [
+    92.9,
+    87.8,
+    96.0,
+    156
+   ],
+   "avalia": [
+    65.4,
+    57.6,
+    72.4,
+    156
+   ],
+   "aplicacao_completa": [
+    53.2,
+    45.4,
+    60.9,
+    156
+   ],
+   "alunos_alcancados": 2616,
+   "aplicacoes": 515
+  },
+  "BRAx": {
+   "no_museu_e_no_programa": 91,
+   "ativos": 81,
+   "oficina": [
+    97.5,
+    91.4,
+    99.3,
+    81
+   ],
+   "avalia": [
+    74.1,
+    63.6,
+    82.4,
+    81
+   ],
+   "aplicacao_completa": [
+    61.7,
+    50.8,
+    71.6,
+    81
+   ],
+   "alunos_alcancados": 1732,
+   "aplicacoes": 349
+  },
+  "Chip": {
+   "no_museu_e_no_programa": 83,
+   "ativos": 75,
+   "oficina": [
+    88.0,
+    78.7,
+    93.6,
+    75
+   ],
+   "avalia": [
+    56.0,
+    44.7,
+    66.7,
+    75
+   ],
+   "aplicacao_completa": [
+    44.0,
+    33.3,
+    55.3,
+    75
+   ],
+   "alunos_alcancados": 884,
+   "aplicacoes": 166
+  },
+  "residentes_ativos_fora_do_museu": {
+   "n": 17,
+   "avalia": [
+    58.8,
+    36.0,
+    78.4,
+    17
+   ],
+   "oficina": [
+    82.4,
+    59.0,
+    93.8,
+    17
+   ]
+  }
+ },
+ "antecipa": {
+  "desfecho": "avalia os alunos no Manna Evidência (residentes ativos)",
+  "continuas": {
+   "dias_presentes": {
+    "avalia_media": 2.41,
+    "avalia_mediana": 2.0,
+    "n_avalia": 101,
+    "nao_avalia_media": 2.28,
+    "nao_avalia_mediana": 2.0,
+    "n_nao": 54,
+    "r_rank_biserial": -0.121,
+    "p": 0.1418100175686105
+   },
+   "questionarios": {
+    "avalia_media": 3.72,
+    "avalia_mediana": 4.0,
+    "n_avalia": 101,
+    "nao_avalia_media": 3.68,
+    "nao_avalia_mediana": 4.0,
+    "n_nao": 53,
+    "r_rank_biserial": -0.035,
+    "p": 0.6227813055130074
+   },
+   "canais": {
+    "avalia_media": 9.46,
+    "avalia_mediana": 10.0,
+    "n_avalia": 102,
+    "nao_avalia_media": 9.41,
+    "nao_avalia_mediana": 10.0,
+    "n_nao": 54,
+    "r_rank_biserial": -0.063,
+    "p": 0.42601715856527334
+   },
+   "kitReportCount": {
+    "avalia_media": 21.49,
+    "avalia_mediana": 15.0,
+    "n_avalia": 102,
+    "nao_avalia_media": 17.83,
+    "nao_avalia_mediana": 12.0,
+    "n_nao": 54,
+    "r_rank_biserial": -0.131,
+    "p": 0.18010646122161922
+   },
+   "commentCount": {
+    "avalia_media": 11.14,
+    "avalia_mediana": 9.0,
+    "n_avalia": 102,
+    "nao_avalia_media": 7.57,
+    "nao_avalia_mediana": 6.0,
+    "n_nao": 54,
+    "r_rank_biserial": -0.212,
+    "p": 0.02951006472041338
+   },
+   "connectionCount": {
+    "avalia_media": 91.49,
+    "avalia_mediana": 71.0,
+    "n_avalia": 102,
+    "nao_avalia_media": 70.74,
+    "nao_avalia_mediana": 54.0,
+    "n_nao": 54,
+    "r_rank_biserial": -0.204,
+    "p": 0.03612010956126417
+   },
+   "auditoriumResponseCount": {
+    "avalia_media": 4.64,
+    "avalia_mediana": 5.0,
+    "n_avalia": 102,
+    "nao_avalia_media": 4.17,
+    "nao_avalia_mediana": 4.0,
+    "n_nao": 54,
+    "r_rank_biserial": -0.153,
+    "p": 0.1126587404605748
+   },
+   "pos_exploracao": {
+    "avalia_media": 4.04,
+    "avalia_mediana": 4.0,
+    "n_avalia": 87,
+    "nao_avalia_media": 4.21,
+    "nao_avalia_mediana": 4.0,
+    "n_nao": 42,
+    "r_rank_biserial": 0.183,
+    "p": 0.08366396086575399
+   },
+   "pos_experimentacao": {
+    "avalia_media": 4.08,
+    "avalia_mediana": 4.0,
+    "n_avalia": 87,
+    "nao_avalia_media": 4.15,
+    "nao_avalia_mediana": 4.0,
+    "n_nao": 42,
+    "r_rank_biserial": 0.072,
+    "p": 0.49995441729059586
+   },
+   "pos_reflexao": {
+    "avalia_media": 4.22,
+    "avalia_mediana": 4.33,
+    "n_avalia": 87,
+    "nao_avalia_media": 4.31,
+    "nao_avalia_mediana": 4.33,
+    "n_nao": 42,
+    "r_rank_biserial": 0.109,
+    "p": 0.30517829976541233
+   },
+   "pos_colaboracao": {
+    "avalia_media": 4.29,
+    "avalia_mediana": 4.33,
+    "n_avalia": 87,
+    "nao_avalia_media": 4.41,
+    "nao_avalia_mediana": 4.33,
+    "n_nao": 42,
+    "r_rank_biserial": 0.146,
+    "p": 0.16934915424583552
+   },
+   "pos_4d": {
+    "avalia_media": 4.16,
+    "avalia_mediana": 4.08,
+    "n_avalia": 87,
+    "nao_avalia_media": 4.27,
+    "nao_avalia_mediana": 4.29,
+    "n_nao": 42,
+    "r_rank_biserial": 0.191,
+    "p": 0.07977109090147848
+   },
+   "textos": {
+    "avalia_media": 2.78,
+    "avalia_mediana": 3.0,
+    "n_avalia": 100,
+    "nao_avalia_media": 2.72,
+    "nao_avalia_mediana": 3.0,
+    "n_nao": 53,
+    "r_rank_biserial": -0.055,
+    "p": 0.43005419826791014
+   },
+   "nivel_max": {
+    "avalia_media": 3.35,
+    "avalia_mediana": 3.0,
+    "n_avalia": 100,
+    "nao_avalia_media": 3.45,
+    "nao_avalia_mediana": 4.0,
+    "n_nao": 53,
+    "r_rank_biserial": 0.046,
+    "p": 0.6290528838604298
+   }
+  },
+  "binarias": {
+   "intencao_30d": {
+    "com": [
+     67.0,
+     57.9,
+     74.9,
+     115
+    ],
+    "sem": [
+     71.4,
+     45.4,
+     88.3,
+     14
+    ],
+    "p_fisher": 1.0
+   },
+   "confianca_alta": {
+    "com": [
+     70.1,
+     61.3,
+     77.6,
+     117
+    ],
+    "sem": [
+     41.7,
+     19.3,
+     68.0,
+     12
+    ],
+    "p_fisher": 0.056961563561915673
+   },
+   "explorar_primeiro": {
+    "com": [
+     66.7,
+     56.4,
+     75.5,
+     90
+    ],
+    "sem": [
+     64.4,
+     51.7,
+     75.4,
+     59
+    ],
+    "p_fisher": 0.8602294467063427
+   },
+   "n4n5_algum": {
+    "com": [
+     62.2,
+     50.8,
+     72.4,
+     74
+    ],
+    "sem": [
+     68.4,
+     57.5,
+     77.6,
+     79
+    ],
+    "p_fisher": 0.49712568226786474
+   },
+   "n4n5_pos": {
+    "com": [
+     62.7,
+     49.0,
+     74.7,
+     51
+    ],
+    "sem": [
+     70.5,
+     59.6,
+     79.5,
+     78
+    ],
+    "p_fisher": 0.4425306979328409
+   }
+  }
+ },
+ "intensidade_entre_quem_avalia": {
+  "dias_presentes~aplicacoes": [
+   0.08,
+   0.4262107303828666,
+   101
+  ],
+  "dias_presentes~alunos": [
+   0.043,
+   0.6700366107219432,
+   101
+  ],
+  "questionarios~aplicacoes": [
+   0.073,
+   0.4689395140712848,
+   101
+  ],
+  "questionarios~alunos": [
+   0.106,
+   0.2914686956316409,
+   101
+  ],
+  "canais~aplicacoes": [
+   0.09,
+   0.3696153480720893,
+   102
+  ],
+  "canais~alunos": [
+   0.081,
+   0.417181252261527,
+   102
+  ],
+  "kitReportCount~aplicacoes": [
+   -0.067,
+   0.5004893445532361,
+   102
+  ],
+  "kitReportCount~alunos": [
+   -0.016,
+   0.8709222401857731,
+   102
+  ],
+  "commentCount~aplicacoes": [
+   -0.162,
+   0.10457930613388373,
+   102
+  ],
+  "commentCount~alunos": [
+   -0.166,
+   0.09524555905894685,
+   102
+  ],
+  "connectionCount~aplicacoes": [
+   0.045,
+   0.6532341923904578,
+   102
+  ],
+  "connectionCount~alunos": [
+   0.102,
+   0.3085320189293842,
+   102
+  ],
+  "auditoriumResponseCount~aplicacoes": [
+   -0.055,
+   0.5840823969247468,
+   102
+  ],
+  "auditoriumResponseCount~alunos": [
+   -0.092,
+   0.3555343675660695,
+   102
+  ],
+  "pos_exploracao~aplicacoes": [
+   0.081,
+   0.4552993677533932,
+   87
+  ],
+  "pos_exploracao~alunos": [
+   0.003,
+   0.975841625707451,
+   87
+  ],
+  "pos_experimentacao~aplicacoes": [
+   -0.019,
+   0.8624819681479371,
+   87
+  ],
+  "pos_experimentacao~alunos": [
+   -0.096,
+   0.3749296840604592,
+   87
+  ],
+  "pos_reflexao~aplicacoes": [
+   0.121,
+   0.26228397602118364,
+   87
+  ],
+  "pos_reflexao~alunos": [
+   0.163,
+   0.13076243289734596,
+   87
+  ],
+  "pos_colaboracao~aplicacoes": [
+   -0.055,
+   0.6142796688103412,
+   87
+  ],
+  "pos_colaboracao~alunos": [
+   0.053,
+   0.6261946397925303,
+   87
+  ],
+  "pos_4d~aplicacoes": [
+   0.006,
+   0.9532479324537051,
+   87
+  ],
+  "pos_4d~alunos": [
+   0.047,
+   0.6682266267141035,
+   87
+  ],
+  "textos~aplicacoes": [
+   0.059,
+   0.5615020093452696,
+   100
+  ],
+  "textos~alunos": [
+   0.106,
+   0.2931415196311815,
+   100
+  ],
+  "nivel_max~aplicacoes": [
+   -0.142,
+   0.158503363084666,
+   100
+  ],
+  "nivel_max~alunos": [
+   -0.087,
+   0.3896786084721972,
+   100
+  ]
+ },
+ "tempo_dias_apos_museu": {
+  "primeira_oficina": {
+   "mediana": 32.0,
+   "q1": 25.0,
+   "q3": 45.0,
+   "n": 145
+  },
+  "primeiro_boletim": {
+   "mediana": 100.0,
+   "q1": 78.0,
+   "q3": 146.75,
+   "n": 102
+  }
+ },
+ "gradiente_envolvimento": {
+  "tercos": {
+   "menor": {
+    "n": 52,
+    "oficina": [
+     86.5,
+     74.7,
+     93.3,
+     52
+    ],
+    "avalia": [
+     53.8,
+     40.5,
+     66.7,
+     52
+    ],
+    "aplicacao_completa": [
+     38.5,
+     26.5,
+     52.0,
+     52
+    ],
+    "comentarios_mediana": 3.0,
+    "conexoes_mediana": 35.0
+   },
+   "intermediário": {
+    "n": 52,
+    "oficina": [
+     94.2,
+     84.4,
+     98.0,
+     52
+    ],
+    "avalia": [
+     63.5,
+     49.9,
+     75.2,
+     52
+    ],
+    "aplicacao_completa": [
+     51.9,
+     38.7,
+     64.9,
+     52
+    ],
+    "comentarios_mediana": 8.0,
+    "conexoes_mediana": 67.0
+   },
+   "maior": {
+    "n": 52,
+    "oficina": [
+     98.1,
+     89.9,
+     99.7,
+     52
+    ],
+    "avalia": [
+     78.8,
+     66.0,
+     87.8,
+     52
+    ],
+    "aplicacao_completa": [
+     69.2,
+     55.7,
+     80.1,
+     52
+    ],
+    "comentarios_mediana": 14.0,
+    "conexoes_mediana": 138.0
+   }
+  },
+  "p_tendencia_spearman": 0.002376374504128894,
+  "p_qui2": 0.02589786434905683,
+  "p_por_etapa": {
+   "oficina": {
+    "com_dias": 0.030057631050409196,
+    "sem_dias": 0.1627136974660969
+   },
+   "avalia": {
+    "com_dias": 0.002376374504128894,
+    "sem_dias": 0.009034039745328699
+   },
+   "aplicacao_completa": {
+    "com_dias": 0.0004906700099982847,
+    "sem_dias": 0.013026835263795208
+   }
+  }
+ },
+ "peso_do_museu_no_sistema": {
+  "professores_que_avaliam_total": 114,
+  "dos_quais_estiveram_no_museu": 104,
+  "alunos_total": 2772,
+  "alunos_de_professores_do_museu": 2610
+ }
+}
